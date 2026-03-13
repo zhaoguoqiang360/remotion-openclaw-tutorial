@@ -5,6 +5,8 @@ RUN apt-get update && apt-get install -y \
     ffmpeg \
     chromium \
     ca-certificates \
+    fonts-noto-cjk \
+    fonts-noto-cjk-extra \
     fonts-liberation \
     libappindicator3-1 \
     libasound2 \

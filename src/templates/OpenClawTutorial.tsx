@@ -22,7 +22,7 @@ const Terminal: React.FC<{
         backgroundColor: "#1e1e1e",
         borderRadius: 12,
         padding: 24,
-        fontFamily: "'SF Mono', 'Monaco', 'Menlo', monospace",
+        fontFamily: "'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif",
         fontSize: 24,
         boxShadow: "0 20px 60px rgba(0,0,0,0.5)",
         border: "1px solid #333",
@@ -244,7 +244,7 @@ const FeishuConfigCard: React.FC<{
                 width: "60%",
                 color: "#6366f1",
                 fontSize: 18,
-                fontFamily: "monospace",
+                fontFamily: "'Noto Sans Mono CJK SC', 'PingFang SC', monospace",
                 fontWeight: 600,
               }}
             >
@@ -325,7 +325,7 @@ const FeishuWebUI: React.FC<{ frame: number; startFrame: number; fps: number }> 
               padding: "10px 14px",
               fontSize: 16,
               color: "#333",
-              fontFamily: "monospace",
+              fontFamily: "'Noto Sans Mono CJK SC', 'PingFang SC', monospace",
             }}
           >
             cli_xxxxxxxxxxxxx
@@ -352,7 +352,7 @@ const FeishuWebUI: React.FC<{ frame: number; startFrame: number; fps: number }> 
               padding: "10px 14px",
               fontSize: 16,
               color: "#333",
-              fontFamily: "monospace",
+              fontFamily: "'Noto Sans Mono CJK SC', 'PingFang SC', monospace",
             }}
           >
             ••••••••••••••••
