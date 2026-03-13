@@ -1,0 +1,31 @@
+# 依赖
+node_modules/
+
+# 构建输出
+dist/
+out/
+*.mp4
+*.mov
+*.gif
+
+# 日志
+*.log
+npm-debug.log*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# 临时文件
+.temp/
+public/audio/*.mp3
+public/audio/*.wav
+public/images/*.png
+public/images/*.jpg
+!public/audio/.gitkeep
+!public/images/.gitkeep

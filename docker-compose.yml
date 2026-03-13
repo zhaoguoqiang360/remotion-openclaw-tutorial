@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  render:
+    build: .
+    volumes:
+      - ./out:/app/out
+    environment:
+      - PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
+      - PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
