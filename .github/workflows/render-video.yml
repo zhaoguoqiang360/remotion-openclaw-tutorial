@@ -36,17 +36,5 @@ jobs:
           path: out/openclaw-tutorial.mp4
           retention-days: 30
 
-      - name: Create Release
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: softprops/action-gh-release@v1
-        with:
-          files: out/openclaw-tutorial.mp4
-          tag_name: video-${{ github.run_number }}
-          name: OpenClaw Tutorial Video ${{ github.run_number }}
-          body: |
-            Automated video rendering of OpenClaw tutorial
-            - Resolution: 1920x1080
-            - Duration: 70 seconds
-            - Quality: 90
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Note: Release step removed to avoid authentication issues
+      # Video is available as download from Artifacts
